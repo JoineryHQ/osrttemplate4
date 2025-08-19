@@ -1,12 +1,12 @@
 {
   "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
-  "name": "cassiopeia",
+  "name": "osrtandromeda",
   "version": "4.0.0",
-  "description": "This file contains details of the assets used by Cassiopeia, the default Joomla 4 site template.",
+  "description": "This file contains details of the assets used by osrtandromeda, a custom Joomla 4 template derived from osrtandromeda for OSRT.",
   "license": "GPL-2.0-or-later",
   "assets": [
     {
-      "name": "template.cassiopeia.ltr",
+      "name": "template.osrtandromeda.ltr",
       "description": "The css file to be used when the site is left to right (LTR).",
       "type": "style",
       "uri": "template.min.css",
@@ -15,7 +15,7 @@
       ]
     },
     {
-      "name": "template.cassiopeia.rtl",
+      "name": "template.osrtandromeda.rtl",
       "description": "The css file to be used when the site is right to left (RTL).",
       "type": "style",
       "uri": "template-rtl.min.css",
@@ -51,7 +51,7 @@
       ]
     },
     {
-      "name": "template.cassiopeia",
+      "name": "template.osrtandromeda",
       "description": "The file containing the javascript for this template.",
       "type": "script",
       "uri": "template.js",
@@ -68,7 +68,7 @@
       "type": "script",
       "uri": "",
       "dependencies": [
-        "template.cassiopeia"
+        "template.osrtandromeda"
       ]
     },
     {
@@ -81,19 +81,19 @@
       ]
     },
     {
-      "name": "template.cassiopeia.ltr",
+      "name": "template.osrtandromeda.ltr",
       "type": "preset",
       "dependencies": [
-        "template.cassiopeia.ltr#style",
-        "template.cassiopeia#script"
+        "template.osrtandromeda.ltr#style",
+        "template.osrtandromeda#script"
       ]
     },
     {
-      "name": "template.cassiopeia.rtl",
+      "name": "template.osrtandromeda.rtl",
       "type": "preset",
       "dependencies": [
-        "template.cassiopeia.rtl#style",
-        "template.cassiopeia#script"
+        "template.osrtandromeda.rtl#style",
+        "template.osrtandromeda#script"
       ]
     },
     {

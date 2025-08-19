@@ -1,0 +1,10 @@
+// Fonts
+$roboto-font-path: "../../../../../vendor/roboto-fontface/fonts" !default;
+@import "../../../../../vendor/roboto-fontface/scss/roboto/sass/roboto-fontface";
+
+:root {
+  --osrtandromeda-font-family-body: "Roboto", sans-serif;
+  --osrtandromeda-font-family-headings: "Roboto", sans-serif;
+  --osrtandromeda-font-weight-headings: 700;
+  --osrtandromeda-font-weight-normal: 400;
+}
