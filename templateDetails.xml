@@ -24,7 +24,7 @@
 		<folder>images</folder>
 	</media>
 	<positions>
-		<position>topbar</position>
+		<position>position-0</position>
 		<position>below-top</position>
 		<position>menu</position>
 		<position>search</position>

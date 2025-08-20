@@ -131,9 +131,9 @@ $wa->getAsset('style', 'fontawesome')->setAttribute('rel', 'lazy-stylesheet');
 ?>">
     <header class="header container-header full-width<?php echo $stickyHeader ? ' ' . $stickyHeader : ''; ?>">
 
-        <?php if ($this->countModules('topbar')) : ?>
+        <?php if ($this->countModules('position-0')) : ?>
             <div class="container-topbar">
-            <jdoc:include type="modules" name="topbar" style="none" />
+            <jdoc:include type="modules" name="position-0" style="none" />
             </div>
         <?php endif; ?>
 
